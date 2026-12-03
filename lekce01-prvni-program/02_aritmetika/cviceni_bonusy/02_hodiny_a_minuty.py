@@ -5,3 +5,4 @@
 #     a kolik minut zbyde.
 
 
+print(200 // 60, "hodin", 200 % 60, "minut")

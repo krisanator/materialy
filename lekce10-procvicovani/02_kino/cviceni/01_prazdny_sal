@@ -1,0 +1,36 @@
+
+# print(vytvor_sal(2, 3))     # [[None, None, None], [None, None, None]]
+
+
+# def vytvor_sal(rada, misto):
+#     sal = []
+#     for rada, misto in enumerate(rada, misto):
+#         for pocet_rad in range(2):
+#             rada = []                   
+#             for cislo_mista in range(3):
+#                 rada.append(None)
+#             sal.append(rada)
+#     return sal
+
+
+# print()
+# vytvor_sal()
+# for i, prvek in enumerate(seznam):
+#     print(i, prvek)
+
+
+def vytvor_sal():
+    sal = []
+    for rady in range(2):
+        rada = []                   
+        for sedadel in range(3):
+            rada.append(None)
+        sal.append(rada)
+    return sal
+
+
+vytvor_sal()
+pocet_rad = len(vytvor_sal())
+
+
+print(vytvor_sal())

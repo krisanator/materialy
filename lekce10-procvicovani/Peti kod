@@ -1,0 +1,23 @@
+POCET_RAD = 5 
+POCET_SEDADEL = 8 
+
+def zobraz():
+    sal = []
+    for i in range(POCET_RAD):
+        rada = []
+        for j in range(POCET_SEDADEL):
+            rada.append(None)
+        sal.append(rada)
+
+    print(" " * 9, end="") # 9 = len("Rada") + mezera + 3 + mezera
+    for i in range(POCET_SEDADEL): 
+        print(i, end=" ")
+    print()
+    for i, rada in enumerate(sal):
+        print(f"Řada {i:>3} ", end="")
+        for sedadlo in rada:
+            if sedadlo is None:
+                print(".", end=" ")
+            else:
+                print("X", end=" ")
+        print()
