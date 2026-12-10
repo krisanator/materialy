@@ -8,7 +8,7 @@
 print(type(42))                     # <class 'int'>
 print(type(2.5))                    # <class 'float'>
 print(type("Anna"))                 # <class 'str'>
-print(type(True))                   # <class 'bool'>
+print(type(True))                   # <class 'bool'> (True/False)
 print(type(["Anna", "Petra"]))      # <class 'list'>
 print(type({"Anna": "dort"}))       # <class 'dict'>
 

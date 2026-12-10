@@ -15,12 +15,12 @@ class Ucet:
 
 anna = Ucet("Anna", 1000)
 
-print(type("5"))                    #
-print(type(5 / 2))                  #
-print(type(("Anna", 34)))           #
-print(type("Anna Nová".split()))    #
-print(type("42".isdigit()))         #
-print(type(None))                   #
-print(type(anna))                   #
-print(type(anna.majitel))           #
-print(type(anna.zustatek))          #
+print(type("5"))                    #str
+print(type(5 / 2))                  #int - melo byt float
+print(type(("Anna", 34)))           #list - melo byt tuple
+print(type("Anna Nová".split()))    #str - melo byt list
+print(type("42".isdigit()))         #int - melo byt bool
+print(type(None))                   #int - melo byt NoneType
+print(type(anna))                   #class - melo byt __main__.Ucet
+print(type(anna.majitel))           #str
+print(type(anna.zustatek))          #int

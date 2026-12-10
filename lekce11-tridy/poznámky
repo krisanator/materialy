@@ -1,0 +1,33 @@
+# Advent of code (přes github)
+
+# tuple:
+print(type((1,2)))
+# class je pokročilejší funkce/metoda
+# class je zaskatulkovani seznamu/tabulky, takze "osoba" nize, pod kterou jsou informace jako je vek, jmeno apod.
+
+vojtovo_jmeno = "Vojtech"
+vojtuv_vek = 34
+
+osoba = {"jmeno":vojtovo_jmeno,"vek":vojtuv_vek}
+
+def predstaveni(osoba):
+    print("Jmenuji se", osoba['jmeno'].upper())
+
+predstaveni(osoba)
+
+# tohle je vestavena class/trida, tridy jsou dobry pro praci s knihovnami, trida je takova sablona
+
+class Osoba:
+    def __init__(self, jmeno, datum_narozeni, pohlavi, hmotnost):
+        self.jmeno = jmeno
+        self.datum_narozeni = datum_narozeni
+        self.pohlavi = pohlavi
+        self.hmotnost = hmotnost
+
+tom = Osoba("Tom", "19.06.1997", "M", 72)
+
+print(tom)
+
+# class se obecne kapitalizuji, podobne jako promenne jsou CAPS
+
+# zvyklost u viceslovnych nazvu class je, ze se to kapitalizuje mezi sebou bez pomlcky, takze ZnamaOsoba, nikoliv Znama_Osoba

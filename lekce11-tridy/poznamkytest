@@ -1,0 +1,77 @@
+class Osoba:
+    def __init__(self, jmeno, datum_narozeni, pohlavi, hmotnost):
+        self.jmeno = jmeno.capitalize()
+        self.datum_narozeni = datum_narozeni
+        self.pohlavi = pohlavi
+        self.hmotnost = hmotnost
+
+
+    def __str__(self):              # takže print(tom) vypise "Osoba se jmenuje Tomáš, narodila se 19.06.1997, vazi 72kg"
+         return f"Osoba se jmenuje {self.jmeno}, narodila se {self.datum_narozeni}, vazi {self.hmotnost}kg"
+        # pozor na to, ze str musi vracet retezec, ne jen ho vypisovat
+        
+    def predstaveni(self):
+        print(f"Jmenuji se {self.jmeno}")
+
+    def priber(self, prirustek):
+            if prirustek > 0:
+                self.hmotnost += prirustek
+                return True
+            else:
+                print("To asi ne")
+                return False
+
+    def zhubni(self, ubytek):
+            if ubytek < 0:
+                self.hmotnost -= ubytek
+            else:
+                 print("To asi ne")
+
+    def vaha(self, jednotky):
+        if jednotky == "g":
+            return self.hmotnost / 1000
+        elif jednotky == "kg":
+            return self.hmotnost
+        else:
+            print("Jednotky musi byt 'kg' nebo 'g', vracim gramy")
+            return self.vaha("g")
+        
+    def zvaz(self):
+        print(f"{self.jmeno} vazi {self.vaha('kg')} kg.")
+
+class Mazlicek:
+    def __init__(self, jmeno, zvire, vlastnik):
+        self.jmeno = jmeno
+        self.zvire = zvire
+        self.vlastnik = vlastnik
+
+    def darovat(self, vlastnik):
+        self.vlastnik = vlastnik
+
+    def __str__(self):
+        return f"Jsem {self.zvire} jmenem {self.jmeno} a muj panicek je {self.vlastnik.jmeno}"
+
+tom = Osoba("tomáš", "19.06.1997", "M", 72)
+kris = Osoba("kristýna", "17.10.1998", "F", 76)
+
+lira = Mazlicek("Lira", "kocka", tom)
+print(lira)
+
+print(kris.jmeno)
+print(tom.jmeno)
+
+tom.predstaveni()
+kris.predstaveni()
+
+kris.priber(2)
+
+kris.zvaz()
+
+print(tom)
+
+# osoby = [
+#     Osoba("Tomáš", "10.2.1999", "M", 72000)
+#     Osoba("Eva", "19.4.1995", "M", 69000)
+#     Osoba("Vojta", "20.7.1992", "M", 73000)
+#     Osoba("Petra", "1.10.1998", "M", 71000)
+# ]

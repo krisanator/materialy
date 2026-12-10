@@ -20,3 +20,10 @@
 #      mléko: 25 Kč
 #      máslo: 60 Kč
 #      Celkem: 88 Kč
+
+class Kosik:
+    def __init__(self)
+
+    def pridej(self, nazev):
+        str(nazev)
+        kosik.append()

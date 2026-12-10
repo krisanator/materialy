@@ -15,31 +15,34 @@
 #      Permanentka je vyčerpaná.
 #      Petra: zbývá 5 vstupů
 
+class Permanentka:
+    def __init__(self, majitel, vstupy):
+            self.majitel = majitel.capitalize()
+            self.vstupy = vstupy
 
-def vypis(permanentka):
-    print(f"{permanentka['majitel']}: zbývá {permanentka['vstupy']} vstupů")
+    def vypis(self):
+        print(f"{self.majitel}: zbývá {self.vstupy} vstupů")
+
+    def pouzij(self):
+        if self.vstupy == 0:
+            return False
+        self.vstupy -= 1
+        return True
 
 
-def pouzij(permanentka):
-    if permanentka["vstupy"] == 0:
-        return False
-    permanentka["vstupy"] -= 1
-    return True
+    def dobij(self, pocet):
+        self.vstupy += pocet
 
 
-def dobij(permanentka, pocet):
-    permanentka["vstupy"] += pocet
+anna = Permanentka("Anna", 10)
+petra = Permanentka("Petra", 0)
 
+anna.vypis()
+anna.pouzij()
+anna.vypis()
 
-anna = {"majitel": "Anna", "vstupy": 10}
-petra = {"majitel": "Petra", "vstupy": 0}
-
-vypis(anna)
-pouzij(anna)
-vypis(anna)
-
-vypis(petra)
-if not pouzij(petra):
+petra.vypis()
+if not petra.pouzij():
     print("Permanentka je vyčerpaná.")
-dobij(petra, 5)
-vypis(petra)
+petra.dobij(5)
+petra.vypis()
