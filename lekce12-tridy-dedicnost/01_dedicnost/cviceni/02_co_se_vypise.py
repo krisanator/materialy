@@ -30,9 +30,9 @@ class Kolo(Vozidlo):
 fabia = Auto("Fabia")
 favorit = Kolo("Favorit")
 
-fabia.jed(100)                          # 1 ?
-favorit.jed(20)                         # 2 ?
-fabia.jed(50)                           # 3 ?
+fabia.jed(100)                          # 1 fabia 100
+favorit.jed(20)                         # 2 favorit 20
+fabia.jed(50)                           # 3 
 fabia.zatrub()                          # 4 ?
 favorit.zazvon()                        # 5 ?
 print(isinstance(favorit, Vozidlo))     # 6 ?

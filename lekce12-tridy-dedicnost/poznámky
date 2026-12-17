@@ -1,0 +1,35 @@
+# pokud ve tride nestanovim promennou, ale pak do tridy narvu promennou pozdeji, tak mi to nespadne na erroru? takže já když napíšu špatně proměnnou, tak já ani debuggingem nezjistím to typo?
+
+# nerozumim zapisu " self.hlad = self.hlad - 10 " -> protože ten hlad se stanovuje zvenčí, ne z té třídy jako takové
+
+# DĚDIČNOST
+# - společná vlastnost nebo schopnost, prostě více tříd může z něčeho pocházet a sdílet podobnosti, např.:
+
+# tohle je predek
+class Zviratko():
+def __init__(self, jmeno):
+    self.jmeno = jmeno
+
+def snez(self)
+
+# tohle je potomek
+class Kotatko(Zviratko):
+def zamnoukej(self, zprava)
+    zprava = "Mnau"
+
+# tohle je potomek
+class Stenatko(Zviratko):
+    def zastekej(self, zprava)
+    zprava = "Haf"
+
+# dvojita dedicnost z rozlišných zdrojů - co to technicky dělá? Pokud mám skupinu A a B, které spolu nijak nesouvisí, a moje třída xy dědí od obou
+# python to technicky umoznuje, jine jazyky ne, neni to doporučované kvůli čistotě dat
+
+# co když někdo poruší pravidla dědičnosti?
+# budu potřebovat překrýt tu funkci, kde vzniká výjimka, normálně tedy napíšu tu funkci znovu a napíšu, co potřbeuji a uplatní se ta poslední (tedy ta aktuální)
+
+
+super() = je něco jako self, ale odkazuje to na předka, ne na sebe
+takže:
+self.energie = self.energie - 1
+super().vydej_zvuk(zprava)

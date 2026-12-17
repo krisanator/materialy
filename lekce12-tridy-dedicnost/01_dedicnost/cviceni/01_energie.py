@@ -44,3 +44,29 @@ class Osoba:
 
     def posilni(self, kolik):
         self.energie = min(100, self.energie + kolik)
+
+class Trenerka(Osoba):
+    def potrap(self, cil):
+        print(f"{self.jmeno} trénuje, {cil.jmeno} cvičí")
+        cil.unav(20)
+
+class Kucharka(Osoba):
+    def uvar(self, cil):
+        print(f"{self.jmeno} vaří, {cil.jmeno} dostane porci")
+        cil.posilni(15)
+
+hana = Trenerka("Hana")
+pavla = Kucharka("Pavla")
+
+hana.potrap(pavla)
+hana.potrap(pavla) 
+pavla.uvar(pavla)
+
+hana.potrap(pavla) 
+hana.potrap(pavla) 
+hana.potrap(pavla) 
+hana.potrap(pavla) 
+
+
+print(pavla)
+print(hana)
